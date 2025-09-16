@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="question.css">
+  <link rel="stylesheet" href="score.css">
+
+
+  <title>Frontend Mentor | Frontend quiz app</title>
+</head>
+
+<body class="">
+
+
+  <main>
+
+    <!-- Start -->
+    <section id="start-menu" class="start-menu" style="display: block;">
+      <!-- background img -->
+      <header class="header-start">
+        <!-- toggle switch button -->
+        <div class="toggle">
+          <img src="assets/images/icon-sun-dark.svg" id="sun-icon">
+          <button class="toggle-btn" id="theme-toggle">
+            <div class="toggle-icon"></div>
+          </button>
+          <img src="assets/images/icon-moon-dark.svg" id="moon-icon">
+        </div>
+      </header>
+
+      <!-- Main container -->
+      <main class="main-content" id="main-content">
+        <!-- Left container -->
+        <div class="welcome-section">
+          <h1 class="text-preset-2-light ">Welcome to the</h1>
+          <h1 class="text-preset-2-medium frontend-quiz">Frontend Quiz!</h1>
+          <h3 class="text-preset-6">Pick a subject to get started.</h3>
+        </div>
+
+        <!-- Right container -->
+        <div class="instruction-text">
+          <button class="subject-item html-btn">
+            <div><img src="assets/images/icon-html.svg" alt=""></div>
+            <span class="text-preset-4">HTML</span>
+          </button>
+          <button class="subject-item css-btn">
+            <div><img src="assets/images/icon-css.svg" alt=""></div>
+            <span class="text-preset-4">CSS</span>
+          </button>
+          <button class="subject-item javascript-btn">
+            <div><img src="assets/images/icon-javascript.svg" alt=""></div>
+            <span class="text-preset-4">JavaScript</span>
+          </button>
+          <button class="subject-item accessibility-btn">
+            <div><img src="assets/images/icon-accessibility.svg" alt=""></div>
+            <span class="text-preset-4">Accessibility</span>
+          </button>
+        </div>
+      </main>
+    </section>
+
+    <!-- Question -->
+    <section id="question" style="display: none;">
+      <!-- header: Subject Container + Light/Dark -->
+      <header class="header-question">
+        <!-- Subject container -->
+        <div class="subject-container subject-item header-content">
+          <div class="subjectBg"><img src="" alt=""></div>
+          <span class="text-preset-4"></span>
+        </div>
+        <!-- toggle switch button -->
+        <div class="toggle">
+          <img src="assets/images/icon-sun-dark.svg" id="sun-icon">
+          <button class="toggle-btn" id="theme-toggle">
+            <div class="toggle-icon"></div>
+          </button>
+          <img src="assets/images/icon-moon-dark.svg" id="moon-icon">
+        </div>
+      </header>
+
+      <!-- question Main container -->
+      <main class="main-content question-content" id="main-content question-container">
+        <!-- Question Text container -->
+        <div class="question-container">
+          <div class="question-text">
+            <div class="text-preset-6 question-number">
+              Question <span id="current-question"></span> of <span id="total-question"></span>
+            </div>
+            <h1 class="text-preset-3 question-text" id="question-text">Which of these color contrast ratios defines the
+              minimum WCAG
+              2.1 Level AA requirement for normal text?</h1>
+          </div>
+          <div class="progress-bar-container">
+            <div id="progress-bar"></div>
+          </div>
+        </div>
+
+        <!-- Right container -->
+        <div class=" instruction-text">
+          <button class="subject-item answer-btn">
+            <div class="text-preset-4 answer-option">A</div>
+            <span class="answer-text text-preset-4">4.5 : 1</span>
+            <!-- <div src="" class="check-mark"></div> -->
+            <img src="" class="check-mark">
+          </button>
+          <button class="subject-item answer-btn">
+            <div class="text-preset-4 answer-option">B</div>
+            <span class="answer-text text-preset-4">4.5 : 1</span>
+            <img src="" class="check-mark">
+          </button>
+          <button class="subject-item answer-btn">
+            <div class="text-preset-4 answer-option">C</div>
+            <span class="answer-text text-preset-4">4.5 : 1</span>
+            <img src="" class="check-mark">
+          </button>
+          <button class="subject-item answer-btn">
+            <div class="text-preset-4 answer-option">D</div>
+            <span class="answer-text text-preset-4">4.5 : 1</span>
+            <img src="" class="check-mark">
+          </button>
+          <button class="subject-item submit-btn">
+            <p class="text-preset-4 ">Submit Answer</p>
+          </button>
+          <div class="error-message-container text-preset-5-regular">
+            <img src="assets/images/icon-error.svg" alt="">
+            Please select an answer before submitting.
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- Score Page -->
+    <section id="score-page" class="score-page" style="display: none;">
+      <!-- Header Score page -->
+      <header class="header-question">
+        <!-- Subject container -->
+        <div class="subject-container subject-item header-content">
+          <div class="subjectBg"><img src="" class="score-subject-icon"></div>
+          <span class="text-preset-4 score-subject-title"></span>
+        </div>
+        <!-- toggle switch button -->
+        <div class="toggle">
+          <img src="assets/images/icon-sun-dark.svg" id="sun-icon">
+          <button class="toggle-btn" id="theme-toggle">
+            <div class="toggle-icon"></div>
+          </button>
+          <img src="assets/images/icon-moon-dark.svg" id="moon-icon">
+        </div>
+      </header>
+
+      <!-- Content Score Page -->
+      <main class="main-content score-container" id="main-content score-container">
+        <!-- Score Text container -->
+        <div class="score-content">
+          <span class="text-preset-2-light">Quiz completed</span>
+          <br>
+          <span class="text-preset-2-medium">You scored...</span>
+        </div>
+
+        <!-- Result container -->
+        <div class="result-container">
+          <div class="result-content">
+            <!-- SUBJECT header -->
+            <div class="subject-container subject-item header-content result-header">
+              <div class="subjectBg"><img src="" class="score-subject-icon"></div>
+              <span class="text-preset-4 score-subject-title"></span>
+            </div>
+
+            <!-- Score detail -->
+            <div class="score-detail">
+              <div class="score-number text-preset-1">8</div>
+              <div class="score-description text-preset-5-regular">Out of 10</div>
+            </div>
+          </div>
+
+          <!-- Play Again Button -->
+          <div class="play-again text-preset-4">
+            Play Again
+          </div>
+        </div>
+      </main>
+    </section>
+  </main>
+
+</body>
+<script src="script.js" defer></script>
+
+</html>

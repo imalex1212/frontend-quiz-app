@@ -1,0 +1,286 @@
+:root {
+    /* ===== Base Colors ===== */
+    --color-bg: #F4F6FA;
+    --color-bg-card: #FFFFFF;
+    --color-text: #313E51;
+    --color-text-muted: #626C7F;
+    --color-text-light: #FFFFFF;
+    --color-text-score: #626C7F;
+    --color-primary: #A729F5;
+    --color-primary-light: rgba(167, 41, 245, 0.5);
+    --color-shadow: rgba(143, 160, 193, 0.14);
+
+    /* ===== Subject Button Colors ===== */
+    --color-html: #FFF5ED;
+    --color-css: #E0FDEF;
+    --color-javascript: #EBF0FF;
+    --color-accessibility: #F6E7FF;
+    /* ===== Background Images ===== */
+    --bg-desktop: url("assets/images/pattern-background-desktop-light.svg");
+    --bg-tablet: url("assets/images/pattern-background-tablet-light.svg");
+    --bg-mobile: url("assets/images/pattern-background-mobile-light.svg");
+
+}
+
+.dark {
+    /* ===== Base Colors ===== */
+    --color-bg: #313E51;
+    --color-bg-card: #3B4D66;
+    --color-text: #FFFFFF;
+    --color-primary: #A729F5;
+    --color-text-score: #ABC1E1;
+    --color-primary-light: rgba(167, 41, 245, 0.5);
+    --color-shadow: rgba(49, 62, 81, 0.14);
+
+    /* ===== Subject Button Colors ===== */
+    --color-html: #FFF5ED;
+    --color-css: #E0FDEF;
+    --color-javascript: #EBF0FF;
+    --color-accessibility: #F6E7FF;
+
+    /* ===== Background Images ===== */
+    --bg-desktop: url("assets/images/pattern-background-desktop-dark.svg");
+    --bg-tablet: url("assets/images/pattern-background-tablet-dark.svg");
+    --bg-mobile: url("assets/images/pattern-background-mobile-dark.svg");
+
+
+}
+
+
+/* ========================= */
+/* Reset & Base */
+/* ========================= */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    background-color: var(--color-bg);
+    /* fallback color */
+    min-height: 100vh;
+    padding: 50px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+    background-image: var(--bg-desktop);
+    background-size: cover;
+    background-position: center;
+}
+
+/* ========================= */
+/* Header & Start Menu */
+/* ========================= */
+.start-menu {
+    padding: 0 50px;
+
+}
+
+header {
+    padding-bottom: 70px;
+}
+
+header .toggle {
+    display: flex;
+    gap: 16px;
+    float: right;
+    justify-content: flex-end;
+    align-items: center;
+    width: 128px;
+    height: 28px;
+}
+
+header .toggle img {}
+
+.toggle-btn {
+    width: 48px;
+    height: 28px;
+    background-color: var(--color-primary);
+    border-radius: 30px;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    position: relative;
+}
+
+.toggle-icon {
+    border-radius: 100%;
+    width: 20px;
+    height: 20px;
+    background-color: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+.toggle-btn.active .toggle-icon {
+    transform: translateX(20px);
+    /* move circle to the right */
+}
+
+/* ========================= */
+/* Main Content */
+/* ========================= */
+
+/* Left: Welcome Section */
+main .welcome-section .frontend-quiz {
+    margin-top: 8px;
+    margin-bottom: 48px;
+    margin-left: -3px;
+}
+
+/* Flex container for left/right content */
+.main-content {
+    display: flex;
+    flex-direction: row;
+    /* side by side on desktop */
+    gap: 128px;
+}
+
+/* Equal-width children */
+.main-content>* {
+    flex: 1;
+    /* automatically 50% each on desktop */
+}
+
+/* Right content: Instructions */
+.main-content .instruction-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Subject items (buttons) */
+.main-content .instruction-text .subject-item {
+    padding: 24px;
+    display: flex;
+    gap: 32px;
+    background-color: var(--color-bg-card);
+    border-radius: 20px;
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    /* Drop shadow */
+    box-shadow: 0 16px 40px var(--color-shadow);
+}
+
+.subject-item div {
+    width: 56px;
+    height: 56px;
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.subject-item div img {
+    width: 40px;
+    height: 40px;
+}
+
+.subject-item span {
+    color: var(--color-text);
+}
+
+/* Button colors */
+.html-btn div {
+    background-color: var(--color-html);
+}
+
+.css-btn div {
+    background-color: var(--color-css);
+}
+
+.javascript-btn div {
+    background-color: var(--color-javascript);
+}
+
+.accessibility-btn div {
+    background-color: var(--color-accessibility);
+}
+
+/* ========================= */
+/* Responsive Design */
+/* ========================= */
+
+/* Tablet: flex stack, full width */
+@media (max-width: 1439px) {
+    body::before {
+        background-image: var(--bg-tablet);
+    }
+
+    .main-content {
+        flex-direction: column;
+        gap: 64px;
+        /* smaller spacing */
+    }
+
+    .main-content>* {
+        flex: 1;
+        /* full width when stacked */
+    }
+    .subject-item{
+        padding: 16px !important;
+    }
+
+}
+
+/* Phone: stacked, tighter spacing */
+@media (max-width: 767px) {
+    body::before {
+        background-image: var(--bg-mobile);
+    }
+
+    .main-content {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .main-content>* {
+        flex: 1;
+        /* full width */
+    }
+
+    .start-menu {
+        padding: 0 20px;
+    }
+
+    header {
+        padding-bottom: 40px;
+    }
+
+    .subject-item div {
+        width: 40px;
+        height: 40px;
+    }
+
+    .subject-item div img {
+        width: 28.5px;
+        height: 28.5px;
+    }
+
+    .toggle {
+        width: 80px;
+        height: 20px;
+    }
+
+    .subject-item {
+        padding: 16px !important;
+        gap: 16px !important;
+    }
+    .header-start{
+        padding-top: 16px;
+        
+    }
+    body {
+        padding: 0;
+    }
+}

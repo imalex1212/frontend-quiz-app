@@ -1,0 +1,175 @@
+/* ========================= */
+/* Base Styles for Quiz Page */
+/* ========================= */
+
+/* Main question section layout */
+#question {
+    padding: 83px 140px; /* desktop default */
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* Header layout: subject info + theme toggle */
+.header-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Subject container in header */
+.header-question .subject-container {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+/* Main content: left (question) + right (answers) */
+.main-content {
+    display: flex;
+    flex-direction: row;
+    gap: 128px;
+    flex: 1;
+}
+
+/* Container for question text and progress bar */
+.question-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Progress bar background */
+.progress-bar-container {
+    background-color: var(--color-bg-card);
+    border-radius: 10px;
+    height: 16px;
+    width: 95%;
+    padding: 4px;
+    overflow: hidden;
+}
+
+/* Progress bar fill */
+.progress-bar-container #progress-bar {
+    border-radius: 10px;
+    background-color: #A729F5;
+    height: 100%;
+    width: 0%;
+}
+
+/* Right side: answer buttons and submit */
+.instruction-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; /* spacing between answer buttons */
+    flex: 1;
+}
+
+/* Option circle for each answer */
+.answer-option {
+    background-color: #F4F6FA;
+    width: 56px;
+    height: 56px;
+    border-radius: 10px;
+    color: #626C7F;
+}
+
+/* Submit button styles */
+.submit-btn {
+    background-color: rgba(167, 41, 245, 0.5) !important;
+    padding: 32px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+    border-radius: 10px !important;
+}
+.submit-btn:hover{
+    background-color: #A729F5 !important;
+}
+/* Answer button hover effects */
+.answer-btn:hover{
+    border:2px solid #A729F5 !important;
+}
+.answer-btn:hover .answer-option{
+    background-color: #A729F5 !important;
+    color: white;
+}
+
+/* Check mark icon for answer feedback */
+.check-mark {
+    margin-left: auto; /* pushes it to the right */
+    width: 20px;
+    height: 20px;
+    display: none; /* hidden by default */
+}
+
+/* Show correct icon */
+.check-mark.correct {
+    content: url(assets/images/icon-correct.svg);
+    display: inline-block;
+}
+
+/* Show error icon */
+.check-mark.error {
+    content: url(assets/images/icon-error.svg);
+    display: inline-block;
+}
+
+/* Error message shown if no answer selected */
+.error-message-container{
+    margin-top: 16px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    display: none;
+}
+/* ========================= */
+/* Responsive Design for Tablet & Phone */
+/* ========================= */
+
+/* Tablet layout adjustments */
+@media (max-width: 1439px) {
+    #question {
+        padding: 40px 64px;
+    }
+
+    .main-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .question-container{
+        justify-content: none;
+    }
+    .progress-bar-container {
+        width: 100%;
+    }
+}
+
+/* Phone layout adjustments */
+@media (max-width: 767px) {
+    #question {
+        padding: 16px 24px !important;
+    }
+
+    .main-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .progress-bar-container {
+        width: 100%;
+    }
+    .submit-btn {
+        margin-top: 0;
+        padding: 24px;
+    }
+    .subject-container{
+        gap:16px;
+    }
+    .header-content{
+        padding: 0px !important;
+    }
+}

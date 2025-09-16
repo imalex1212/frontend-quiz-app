@@ -1,0 +1,148 @@
+/* -------------------- */
+/* Rubik Font Families  */
+/* -------------------- */
+@font-face {
+  font-family: 'Rubik';
+  src: url('./assets/fonts/Rubik-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('./assets/fonts/Rubik-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('./assets/fonts/static/Rubik-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('./assets/fonts/static/Rubik-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Rubik';
+  src: url('./assets/fonts/static/Rubik-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* -------------------- */
+/* Text Presets (Desktop first) */
+/* -------------------- */
+.text-preset-1 {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  font-size: 144px;
+  line-height: 100%;
+}
+
+.text-preset-2-light {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 300;
+  font-size: 64px;
+  line-height: 100%;
+  color: var(--color-text);
+}
+.text-preset-2-medium {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  font-size: 64px;
+  line-height: 100%;
+  color: var(--color-text);
+}
+
+
+.text-preset-3 {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 120%;
+  color: var(--color-text);
+}
+
+.text-preset-4 {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 100%;
+}
+
+.text-preset-5-medium {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 150%;
+}
+
+.text-preset-5-regular {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 150%;
+  color: white;
+}
+
+.text-preset-6 {
+  font-family: 'Rubik', sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 150%;
+  color: var(--color-text-muted);
+}
+
+/* -------------------- */
+/* Mobile Overrides     */
+/* -------------------- */
+@media (max-width: 375px) {
+  .text-preset-1 {
+    font-size: 88px;
+    line-height: 100%;
+  }
+
+  .text-preset-2-light {
+    font-size: 40px;
+    line-height: 100%;
+  }
+    .text-preset-2-medium {
+    font-size: 40px;
+    line-height: 100%;
+  }
+
+  .text-preset-3 {
+    font-size: 20px;
+    line-height: 120%;
+  }
+
+  .text-preset-4 {
+    font-size: 18px;
+    line-height: 100%;
+  }
+
+  .text-preset-5-medium,
+  .text-preset-5-regular,
+  .text-preset-6 {
+    font-size: 14px;
+    line-height: 150%;
+  }
+
+  /* Make preset-5 italic on mobile if needed */
+  .text-preset-5-medium {
+    font-style: italic;
+  }
+}
